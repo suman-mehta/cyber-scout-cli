@@ -1,0 +1,15 @@
+{
+  "name": "cyber-scout-cli",
+  "version": "1.0.0",
+  "description": "A zero‑dependency CLI for OSINT lookups and static code vulnerability scanning.",
+  "type": "module",
+  "bin": {
+    "cyber-scout": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node test/index.test.js"
+  },
+  "keywords": ["osint","vulnerability","scanner","cli","nodejs"],
+  "author": "Suman Mehta",
+  "license": "MIT"
+}
